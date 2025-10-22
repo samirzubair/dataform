@@ -1,0 +1,5 @@
+Flask
+google-cloud-bigquery
+google-cloud-sql-connector
+pg8000
+SQLAlchemy
